@@ -22,14 +22,20 @@ Every project is built with dedication, continuous testing and a commitment to i
 
 <p align="center"><img src="img/separator.svg" alt="" width="100%"></p>
 
-### Help and support
+### Contact and help
 
-Something fails? [Open an issue](https://github.com/HaDezOG/Assassins-Creed-Rogue-Overhaul/issues) or write on [Nexus Mods](https://www.nexusmods.com/assassinscreedrogue/mods/502?tab=posts).
+Something fails? [Open an issue](https://github.com/HaDezOG/Assassins-Creed-Rogue-Overhaul/issues) or write on [Nexus Mods](https://www.nexusmods.com/assassinscreedrogue/mods/502?tab=posts). For anything else: [hadezogx@gmail.com](mailto:hadezogx@gmail.com).
 
 <p align="center"><img src="img/separator.svg" alt="" width="100%"></p>
 
+### ❤️ Support the development
+
 <p align="center"><a href="https://github.com/sponsors/HaDezOG"><img src="img/sponsor-banner.jpg" alt="Support the development. Help bring new life to the games we love." width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/sponsors/HaDezOG"><img src="https://img.shields.io/badge/Sponsor-HaDezOG-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor HaDezOG"></a></p>
+<p align="center">
+  <a href="https://github.com/sponsors/HaDezOG"><img src="https://img.shields.io/badge/Sponsor-HaDezOG-EA4AAA?style=for-the-badge&labelColor=0b0b0e&logo=githubsponsors&logoColor=white" alt="Sponsor HaDezOG"></a>
+  <a href="mailto:hadezogx@gmail.com"><img src="https://img.shields.io/badge/E--mail-hadezogx%40gmail.com-c01a22?style=for-the-badge&labelColor=0b0b0e" alt="E-mail"></a>
+  <a href="https://www.nexusmods.com/assassinscreedrogue/mods/502"><img src="https://img.shields.io/badge/Nexus-Mods-c9a35c?style=for-the-badge&labelColor=0b0b0e" alt="Nexus Mods"></a>
+</p>
 
-<p align="center">The mods are free, and sponsoring them is entirely optional.</p>
+<p align="center">Your support gives me more time to test, fix and improve these projects.<br>Everything I publish stays free, and sponsoring is entirely optional.</p>
