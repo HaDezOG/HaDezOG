@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/sponsors/HaDezOG"><img src="https://raw.githubusercontent.com/HaDezOG/HaDezOG/93ff2a6a6644ded81f5117e6af20440df17f07dd/img/sponsor-banner.jpg" width="620" alt="Support HaDezOG Studios on GitHub · Apoya a HaDezOG Studios en GitHub"></a><br>
+  <strong><a href="https://github.com/sponsors/HaDezOG">💗 Sponsor HaDezOG on GitHub · Apoya a HaDezOG en GitHub</a></strong><br>
+  <sub>Sponsorship is optional. All public releases stay free. · El apoyo es voluntario. Todas las versiones públicas seguirán siendo gratuitas.</sub>
+</p>
+
 <p align="center"><img src="img/banner.jpg" alt="HaDezOG. Game overhauls and modding" width="100%"></p>
 
 I'm HaDezOG, an independent mod developer focused on game overhauls, gameplay improvements, visual enhancements and quality-of-life features.
@@ -41,8 +47,6 @@ Become part of the **HaDezOG | Overhaul Community**: talk directly with the deve
 <p align="center"><img src="img/separator.svg" alt="" width="100%"></p>
 
 ### ❤️ Support the development
-
-<p align="center"><a href="https://github.com/sponsors/HaDezOG"><img src="img/sponsor-banner.jpg" alt="Support the development. Help bring new life to the games we love." width="100%"></a></p>
 
 <p align="center">
   <a href="https://github.com/sponsors/HaDezOG"><img src="https://img.shields.io/badge/Sponsor-HaDezOG-EA4AAA?style=for-the-badge&labelColor=0b0b0e&logo=githubsponsors&logoColor=white" alt="Sponsor HaDezOG"></a>
