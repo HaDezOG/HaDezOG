@@ -28,6 +28,18 @@ Something fails? [Open an issue](https://github.com/HaDezOG/Assassins-Creed-Rogu
 
 <p align="center"><img src="img/separator.svg" alt="" width="100%"></p>
 
+### 💬 Join the Official Discord Community
+
+<p align="center"><a href="https://discord.gg/PrzD8tY5JC"><img src="img/discord-banner.jpg" alt="Join the community. News, help, ideas and good company." width="100%"></a></p>
+
+Become part of the **HaDezOG | Overhaul Community**: talk directly with the developer, share your feedback, report bugs, suggest features and help shape future overhaul projects. The latest news lands there too, and it is a place to meet other players.
+
+**Your feedback helps make every project better.** It is free, and open to everybody.
+
+<p align="center"><a href="https://discord.gg/PrzD8tY5JC"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&labelColor=0b0b0e&logo=discord&logoColor=white" alt="Discord"></a></p>
+
+<p align="center"><img src="img/separator.svg" alt="" width="100%"></p>
+
 ### ❤️ Support the development
 
 <p align="center"><a href="https://github.com/sponsors/HaDezOG"><img src="img/sponsor-banner.jpg" alt="Support the development. Help bring new life to the games we love." width="100%"></a></p>
